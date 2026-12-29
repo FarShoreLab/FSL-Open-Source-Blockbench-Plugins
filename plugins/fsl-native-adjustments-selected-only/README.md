@@ -1,8 +1,29 @@
 # FarShoreLab 原版图像调节：仅作用于选中块
 
-FarShoreLab Blockbench 插件，为原生亮度/对比度、色相/饱和度、曲线和不透明度调节增加“仅作用于选中块”选项。当前版本为实验版。
+版本：v0.1.0
 
-构建文件：fsl_native_adjustments_selected_only.js
+为原生亮度/对比度、色相/饱和度、曲线和不透明度调节增加「仅作用于选中块」选项。当前版本为实验版。
 
-许可：GPL-3.0-or-later。完整许可文本见 https://www.gnu.org/licenses/gpl-3.0.html。
-更新日期：2026-09-24
+## 安装
+
+在 Blockbench 中通过「文件 → 插件 → 从文件加载插件」加载 [fsl_native_adjustments_selected_only.js](fsl_native_adjustments_selected_only.js)。
+
+## 使用
+
+1. 选中要调节的方块或网格，打开上述任一原生图像调节对话框。
+2. 勾选「仅作用于选中块」，调整参数并检查预览。
+3. 确认效果后应用调节。取消勾选可恢复原生调节范围。
+
+## 兼容说明
+
+调节范围由选中元素的 UV 覆盖区域决定。若其他元素共用同一片贴图像素，它们的显示也会变化。
+
+## 许可证
+
+GPL-3.0-or-later，详见 [LICENSE](LICENSE)。
+
+## 更新记录
+
+### v0.1.0 · 2026-09-24
+
+- 实验版，为四种原生图像调节提供「仅作用于选中块」选项。
